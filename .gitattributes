@@ -1,0 +1,18 @@
+# Yousj SkyDive：24 种语言全部让 GitHub Linguist 检测到
+conformance/** linguist-detectable=true linguist-generated=false linguist-vendored=false
+sdks/** linguist-detectable=true linguist-vendored=false
+companions/** linguist-detectable=true linguist-vendored=false
+relay/** linguist-detectable=true linguist-vendored=false
+web-join/** linguist-detectable=true linguist-vendored=false
+analytics/** linguist-detectable=true linguist-vendored=false
+model/** linguist-detectable=true linguist-vendored=false
+contracts/** linguist-detectable=true linguist-vendored=false
+macros/** linguist-detectable=true linguist-vendored=false
+sql/** linguist-detectable=true linguist-vendored=false
+tools/** linguist-detectable=true linguist-vendored=false
+*.matlab linguist-language=MATLAB
+companions/macos/objc/*.m linguist-language=Objective-C
+conformance/objective-c/*.m linguist-language=Objective-C
+conformance/matlab/*.matlab linguist-language=MATLAB
+*.sh linguist-language=Shell
+*.sql linguist-language=SQL

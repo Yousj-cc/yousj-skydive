@@ -1,0 +1,7 @@
+# Yousj SkyDive protocol conformance case 0624 (schema-derived, protocol/schema.json) action=system_change
+case_0624 <- list(
+  case_id = 624,
+  action = "system_change",
+  expected_status = "pending_approval",
+  payload = "{\"type\":\"system_change\",\"params\":{\"command\":\"ver\"}}"
+)

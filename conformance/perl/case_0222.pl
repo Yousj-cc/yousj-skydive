@@ -1,0 +1,9 @@
+# Yousj SkyDive protocol conformance case 0222 (schema-derived, protocol/schema.json) action=run_command
+package SkyDive::Conformance::Case0222;
+use strict;
+use warnings;
+
+sub payload { return '{"type":"run_command","params":{"command":"whoami"}}'; }
+sub expected_status { return 'pending_approval'; }
+
+1;

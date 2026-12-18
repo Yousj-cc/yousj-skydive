@@ -1,0 +1,5 @@
+% Yousj SkyDive protocol conformance case 0119 (schema-derived, protocol/schema.json) action=scroll
+function payload = case_0119_payload()
+% 返回动作载荷 JSON，期望状态 pending_approval
+payload = '{"type":"scroll","params":{"x":563,"y":907,"delta":360,"mode":"foreground"}}';
+end

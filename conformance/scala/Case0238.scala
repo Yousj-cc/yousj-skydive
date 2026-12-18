@@ -1,0 +1,6 @@
+// Yousj SkyDive protocol conformance case 0238 (schema-derived, protocol/schema.json) action=list_windows
+object Case0238 {
+  val action: String = "list_windows"
+  val expectedStatus: String = "queued"
+  def payload: String = "{\"type\":\"list_windows\",\"params\":{}}"
+}

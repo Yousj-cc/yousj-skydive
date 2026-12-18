@@ -1,0 +1,10 @@
+// Yousj SkyDive protocol conformance case 0187 (schema-derived, protocol/schema.json) action=system_change
+#import <Foundation/Foundation.h>
+
+NSString *SkyDiveCase0187Payload(void) {
+    return @"{\"type\":\"system_change\",\"params\":{\"command\":\"whoami\"}}";
+}
+
+NSString *SkyDiveCase0187ExpectedStatus(void) {
+    return @"pending_approval";
+}

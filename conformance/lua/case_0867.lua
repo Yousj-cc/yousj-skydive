@@ -1,0 +1,7 @@
+-- Yousj SkyDive protocol conformance case 0867 (schema-derived, protocol/schema.json) action=wait
+return {
+  case_id = 867,
+  action = "wait",
+  expected_status = "queued",
+  payload = "{\"type\":\"wait\",\"params\":{\"seconds\":3}}",
+}

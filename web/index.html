@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yousj SkyDive 机主控制台 v1.0.0</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="glow glow-a"></div><div class="glow glow-b"></div><div class="grid"></div>
+<header class="topbar glass">
+  <div class="brand">
+    <div class="logo" aria-hidden="true"><span class="cursor-arrow"></span></div>
+    <div>
+      <h1>Yousj SkyDive</h1>
+      <p>多 AI 并发操控 · 每人一个带名光标 · 后台静默不抢鼠标</p>
+    </div>
+  </div>
+  <div class="top-meta">
+    <span class="pill" id="version-pill">v1.0.0</span>
+    <span class="pill" id="executor-pill">执行器检测中</span>
+    <span class="pill" id="net-pill">网络探测中</span>
+  </div>
+</header>
+
+<main>
+  <section class="panel glass invite-panel">
+    <div class="panel-head">
+      <h2>加入指令</h2>
+      <span class="hint">一次性令牌 · 用后失效 · 只在本机显示</span>
+    </div>
+    <div class="invite-controls">
+      <div class="segmented" role="tablist" aria-label="加入类型">
+        <button id="kind-remote" class="seg active" type="button">远程 AI</button>
+        <button id="kind-internal" class="seg" type="button">内部 AI</button>
+      </div>
+      <label class="ttl">有效期
+        <select id="ttl">
+          <option value="10" selected>10 分钟</option>
+          <option value="30">30 分钟</option>
+          <option value="60">1 小时</option>
+          <option value="240">4 小时</option>
+        </select>
+      </label>
+      <button id="gen-invite" class="btn primary" type="button">生成加入指令</button>
+      <button id="copy-invite" class="btn" type="button" disabled>复制指令</button>
+    </div>
+    <textarea id="instruction" readonly placeholder="点「生成加入指令」，把整段文字发给外面的 AI，它起名后即可加入操控这台电脑。远程加入需路由器端口转发或隧道，见 README 的 NAT 说明。"></textarea>
+    <div id="invite-list" class="invite-list"></div>
+  </section>
+
+  <section class="panel glass map-panel">
+    <div class="panel-head">
+      <h2>光标地图</h2>
+      <span class="hint" id="map-hint">等比缩放示意 · 真光标在桌面 overlay 上</span>
+    </div>
+    <div id="cursor-map" class="cursor-map">
+      <div class="map-empty" id="map-empty">还没有 AI 加入<br><span>生成加入指令发出去，这里会出现它的带名光标</span></div>
+    </div>
+  </section>
+
+  <section class="panel glass agents-panel">
+    <div class="panel-head">
+      <h2>在线 AI</h2>
+      <span class="hint" id="agents-count"></span>
+    </div>
+    <div id="agents" class="agents"></div>
+  </section>
+
+  <section class="panel glass approvals-panel">
+    <div class="panel-head">
+      <h2>高风险审批</h2>
+      <span class="hint">删文件 / 装软件 / 改系统 / 前台抢鼠标，都要你点头</span>
+    </div>
+    <div id="approvals" class="approvals"></div>
+  </section>
+
+  <section class="panel glass macros-panel">
+    <div class="panel-head">
+      <h2>Lua 宏</h2>
+      <span class="hint">macros/ 目录 · 只允许普通动作</span>
+    </div>
+    <div id="macros" class="macros"></div>
+  </section>
+
+  <section class="panel glass audit-panel">
+    <div class="panel-head">
+      <h2>审计日志</h2>
+      <a class="btn small" href="/api/v1/owner/audit.csv">导出 CSV</a>
+    </div>
+    <div id="audit" class="audit"></div>
+  </section>
+</main>
+
+<footer>Yousj SkyDive v1.0.0 · 机主接口只允许本机访问 · 令牌只存哈希不进日志</footer>
+<script src="/app.js"></script>
+</body>
+</html>

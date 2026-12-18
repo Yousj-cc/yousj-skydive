@@ -1,0 +1,12 @@
+[package]
+name = "yousj-skydive-executor"
+version = "1.0.0"
+edition = "2021"
+description = "Yousj SkyDive 原生执行器：overlay 带名光标、后台 PostMessage 操控（零依赖）"
+
+[[bin]]
+name = "YousjSkyDiveExecutor"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3

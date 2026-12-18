@@ -1,0 +1,3 @@
+-- Yousj SkyDive protocol conformance case 0746 (schema-derived, protocol/schema.json) action=scroll
+INSERT INTO conformance_cases (case_id, action_type, payload_json, expected_status)
+VALUES (746, 'scroll', '{"type":"scroll","params":{"x":722,"y":658,"delta":120}}', 'queued');

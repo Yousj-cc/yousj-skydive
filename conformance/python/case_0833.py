@@ -1,0 +1,14 @@
+# Yousj SkyDive protocol conformance case 0833 (schema-derived, protocol/schema.json) action=system_change
+import json
+
+CASE_ID = 833
+ACTION = "system_change"
+EXPECTED_STATUS = "pending_approval"
+
+
+def payload():
+    return json.loads("{\"type\":\"system_change\",\"params\":{\"command\":\"ipconfig\"}}")
+
+
+def check(resp):
+    return resp.get('status') == EXPECTED_STATUS

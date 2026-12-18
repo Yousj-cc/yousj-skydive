@@ -1,0 +1,11 @@
+<?php
+// Yousj SkyDive protocol conformance case 0169 (schema-derived, protocol/schema.json) action=kill_process
+declare(strict_types=1);
+
+function skydive_case_0169_payload(): string {
+    return '{"type":"kill_process","params":{"path":"calc.exe"}}';
+}
+
+function skydive_case_0169_expected(): string {
+    return 'pending_approval';
+}

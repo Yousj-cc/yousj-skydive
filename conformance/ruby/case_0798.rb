@@ -1,0 +1,10 @@
+# Yousj SkyDive protocol conformance case 0798 (schema-derived, protocol/schema.json) action=restart
+module SkyDiveConformance
+  def self.case_0798_payload
+    "{\"type\":\"restart\",\"params\":{}}"
+  end
+
+  def self.case_0798_expected
+    "pending_approval"
+  end
+end

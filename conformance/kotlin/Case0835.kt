@@ -1,0 +1,6 @@
+// Yousj SkyDive protocol conformance case 0835 (schema-derived, protocol/schema.json) action=shutdown
+object Case0835 {
+    const val ACTION: String = "shutdown"
+    const val EXPECTED_STATUS: String = "pending_approval"
+    fun payload(): String = "{\"type\":\"shutdown\",\"params\":{}}"
+}

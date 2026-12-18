@@ -1,0 +1,7 @@
+// Yousj SkyDive protocol conformance case 0164 (schema-derived, protocol/schema.json) action=wait
+pub const CASE_0164_ACTION: &str = "wait";
+pub const CASE_0164_EXPECTED: &str = "queued";
+
+pub fn case_0164_payload() -> &'static str {
+    "{\"type\":\"wait\",\"params\":{\"seconds\":0.5}}"
+}

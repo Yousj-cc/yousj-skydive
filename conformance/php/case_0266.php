@@ -1,0 +1,11 @@
+<?php
+// Yousj SkyDive protocol conformance case 0266 (schema-derived, protocol/schema.json) action=restart
+declare(strict_types=1);
+
+function skydive_case_0266_payload(): string {
+    return '{"type":"restart","params":{}}';
+}
+
+function skydive_case_0266_expected(): string {
+    return 'pending_approval';
+}

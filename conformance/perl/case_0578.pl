@@ -1,0 +1,9 @@
+# Yousj SkyDive protocol conformance case 0578 (schema-derived, protocol/schema.json) action=open_app
+package SkyDive::Conformance::Case0578;
+use strict;
+use warnings;
+
+sub payload { return '{"type":"open_app","params":{"app":"explorer.exe"}}'; }
+sub expected_status { return 'queued'; }
+
+1;

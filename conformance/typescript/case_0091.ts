@@ -1,0 +1,9 @@
+// Yousj SkyDive protocol conformance case 0091 (schema-derived, protocol/schema.json) action=install_software
+import type { ActionRequest, ActionStatus } from "../../sdks/typescript/src/types";
+
+export const case0091: { caseId: number; action: string; expectedStatus: ActionStatus; payload: () => ActionRequest } = {
+  caseId: 91,
+  action: "install_software",
+  expectedStatus: "pending_approval",
+  payload: () => JSON.parse("{\"type\":\"install_software\",\"params\":{\"command\":\"dir\"}}") as ActionRequest,
+};

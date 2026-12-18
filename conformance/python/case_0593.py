@@ -1,0 +1,14 @@
+# Yousj SkyDive protocol conformance case 0593 (schema-derived, protocol/schema.json) action=right_click
+import json
+
+CASE_ID = 593
+ACTION = "right_click"
+EXPECTED_STATUS = "queued"
+
+
+def payload():
+    return json.loads("{\"type\":\"right_click\",\"params\":{\"x\":821,\"y\":109,\"button\":\"middle\"}}")
+
+
+def check(resp):
+    return resp.get('status') == EXPECTED_STATUS

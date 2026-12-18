@@ -1,0 +1,12 @@
+// Yousj SkyDive protocol conformance case 0616 (schema-derived, protocol/schema.json) action=open_app
+package conformance
+
+// Case0616Payload 返回动作载荷 JSON
+func Case0616Payload() string {
+	return "{\"type\":\"open_app\",\"params\":{\"app\":\"calc.exe\"}}"
+}
+
+// Case0616ExpectedStatus 期望状态
+func Case0616ExpectedStatus() string {
+	return "queued"
+}

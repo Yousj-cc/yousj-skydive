@@ -1,0 +1,3 @@
+-- Yousj SkyDive protocol conformance case 0156 (schema-derived, protocol/schema.json) action=right_click
+INSERT INTO conformance_cases (case_id, action_type, payload_json, expected_status)
+VALUES (156, 'right_click', '{"type":"right_click","params":{"x":12,"y":708,"button":"left"}}', 'queued');

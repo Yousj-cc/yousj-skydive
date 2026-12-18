@@ -1,0 +1,56 @@
+ts,agent_name,event,action_type,detail
+2026-12-18T04:01:07Z,Alpha,join,,remote 加入，领光标
+2026-12-18T04:02:14Z,Beta,join,,internal 加入，领光标
+2026-12-18T04:03:21Z,Gamma,join,,remote 加入，领光标
+2026-12-18T04:04:28Z,Alpha,action_done,move,耗时 80ms
+2026-12-18T04:05:35Z,Beta,action_done,click,耗时 93ms
+2026-12-18T04:06:42Z,Gamma,action_done,type,耗时 106ms
+2026-12-18T04:07:49Z,Alpha,action_done,screenshot,耗时 119ms
+2026-12-18T04:08:56Z,Beta,action_done,list_windows,耗时 132ms
+2026-12-18T04:09:03Z,Beta,action_failed,list_windows,目标窗口无响应（PostMessage 未被处理）
+2026-12-18T04:10:10Z,Gamma,action_done,open_app,耗时 145ms
+2026-12-18T04:11:17Z,Alpha,action_done,scroll,耗时 158ms
+2026-12-18T04:12:24Z,Beta,action_done,key,耗时 171ms
+2026-12-18T04:13:31Z,Gamma,action_done,move,耗时 184ms
+2026-12-18T04:14:38Z,Alpha,action_done,click,耗时 197ms
+2026-12-18T04:15:45Z,Beta,action_done,type,耗时 210ms
+2026-12-18T04:16:52Z,Gamma,action_done,screenshot,耗时 223ms
+2026-12-18T04:17:59Z,Alpha,action_done,list_windows,耗时 236ms
+2026-12-18T04:18:06Z,Beta,action_done,open_app,耗时 249ms
+2026-12-18T04:19:13Z,Beta,action_failed,open_app,目标窗口无响应（PostMessage 未被处理）
+2026-12-18T04:20:20Z,Gamma,action_done,scroll,耗时 262ms
+2026-12-18T04:21:27Z,Alpha,action_done,key,耗时 275ms
+2026-12-18T04:22:34Z,Beta,action_done,move,耗时 288ms
+2026-12-18T04:23:41Z,Gamma,action_done,click,耗时 301ms
+2026-12-18T04:24:48Z,Alpha,action_done,type,耗时 314ms
+2026-12-18T04:25:55Z,Beta,action_done,screenshot,耗时 327ms
+2026-12-18T04:26:02Z,Gamma,action_done,list_windows,耗时 340ms
+2026-12-18T04:27:09Z,Alpha,action_done,open_app,耗时 353ms
+2026-12-18T04:28:16Z,Beta,action_done,scroll,耗时 366ms
+2026-12-18T04:29:23Z,Beta,action_failed,scroll,目标窗口无响应（PostMessage 未被处理）
+2026-12-18T04:30:30Z,Gamma,action_done,key,耗时 379ms
+2026-12-18T04:31:37Z,Alpha,action_done,move,耗时 392ms
+2026-12-18T04:32:44Z,Beta,action_done,click,耗时 405ms
+2026-12-18T04:33:51Z,Gamma,action_done,type,耗时 418ms
+2026-12-18T04:34:58Z,Alpha,action_done,screenshot,耗时 431ms
+2026-12-18T04:35:05Z,Beta,action_done,list_windows,耗时 444ms
+2026-12-18T04:36:12Z,Gamma,action_done,open_app,耗时 457ms
+2026-12-18T04:37:19Z,Alpha,action_done,scroll,耗时 470ms
+2026-12-18T04:38:26Z,Beta,action_done,key,耗时 483ms
+2026-12-18T04:39:33Z,Beta,action_failed,key,目标窗口无响应（PostMessage 未被处理）
+2026-12-18T04:40:40Z,Gamma,action_done,move,耗时 496ms
+2026-12-18T04:41:47Z,Alpha,action_done,click,耗时 509ms
+2026-12-18T04:42:54Z,Beta,action_done,type,耗时 522ms
+2026-12-18T04:43:01Z,Gamma,action_done,screenshot,耗时 535ms
+2026-12-18T04:44:08Z,Alpha,approval_requested,run_command,命令摘要：git status …（前40字符）
+2026-12-18T04:45:15Z,Alpha,approval_approved,run_command,机主批准
+2026-12-18T04:46:22Z,Alpha,action_done,run_command,退出码 0
+2026-12-18T04:47:29Z,Beta,approval_requested,delete_file,路径摘要：桌面/临时文件
+2026-12-18T04:48:36Z,Beta,approval_rejected,delete_file,机主拒绝
+2026-12-18T04:49:43Z,Gamma,approval_requested,install_software,安装包摘要：example-setup
+2026-12-18T04:50:50Z,Gamma,approval_approved,install_software,机主批准
+2026-12-18T04:51:57Z,,auth_failed,,会话令牌无效
+2026-12-18T04:51:57Z,,token_reuse_rejected,,一次性令牌已被使用，重用被拒
+2026-12-18T04:52:04Z,Alpha,rate_limited,screenshot,截图超限 20 次/分钟，返回 429
+2026-12-18T04:53:11Z,Gamma,kick,,机主踢出，会话立即失效
+2026-12-18T04:54:18Z,Beta,leave,,主动离开

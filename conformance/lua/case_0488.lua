@@ -1,0 +1,7 @@
+-- Yousj SkyDive protocol conformance case 0488 (schema-derived, protocol/schema.json) action=run_command
+return {
+  case_id = 488,
+  action = "run_command",
+  expected_status = "pending_approval",
+  payload = "{\"type\":\"run_command\",\"params\":{\"command\":\"ipconfig\"}}",
+}
