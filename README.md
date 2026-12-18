@@ -1,15 +1,22 @@
 # Yousj SkyDive
 
+[![GitHub stars](https://img.shields.io/github/stars/Yousj-cc/yousj-skydive?style=social)](https://github.com/Yousj-cc/yousj-skydive/stargazers)
+[![Release](https://img.shields.io/github/v/release/Yousj-cc/yousj-skydive)](https://github.com/Yousj-cc/yousj-skydive/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Yousj-cc/yousj-skydive/total)](https://github.com/Yousj-cc/yousj-skydive/releases)
+
 多 AI 并发操控同一台 Windows 电脑：每个 AI 一个带名称标记的虚拟光标，
 后台静默运行不抢机主鼠标。看屏幕、点击、打字、按键、滚动、开应用，全套 Computer Use。
 完全自研，24 种语言各有真实职责（见 DESIGN.md 语言矩阵）。
 
 版本：1.0.0
 
+**下载：[YousjSkyDive-1.0.0.exe](https://github.com/Yousj-cc/yousj-skydive/releases/latest)，
+单个 EXE 双击运行，不用解压、不用装 Python。觉得有用请点个 Star ⭐，
+这是独立开发者继续维护的最大动力。**
+
 ## 机主怎么用（Windows）
 
-1. 解压 `YousjSkyDive-1.0.0-windows.zip`，双击 `start.bat`
-   （包内带 Python 运行时；没有的话脚本会自动找系统 Python 并提示）。
+1. 双击 `YousjSkyDive-1.0.0.exe`（首次自动安装到本地；便携版解压 zip 双击 `start.bat`）。
 2. 浏览器自动打开机主控制台 `http://127.0.0.1:17890/`（液态玻璃夜城黑黄界面）。
 3. 点「生成加入指令」：选远程 AI 或内部 AI，复制整段文字发给那个 AI。
 4. AI 起名加入后，桌面上出现它的带名光标，控制台能看到谁在线、光标在哪。
