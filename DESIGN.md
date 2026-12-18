@@ -209,7 +209,7 @@ GitHub Linguist 按字节统计，扩展名用对、.gitattributes 声明可检�
 
 ## 10. 协议一致性用例库与仓库
 
-公开仓库 yousj666/yousj-skydive。文件总数几万量级（目标 20000+ 被 git 跟踪）：
+公开仓库 Yousj-cc/yousj-skydive。文件总数几万量级（目标 20000+ 被 git 跟踪）：
 靠协议一致性用例库 conformance/<语言>/ 实现——按 protocol/schema.json 的
 动作与参数组合，由 tools/generate_conformance.py 为每种语言生成动作构建器
 用例模块（每文件一个用例：构建该语言的动作载荷并附期望 JSON），

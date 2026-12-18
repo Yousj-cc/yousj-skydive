@@ -43,7 +43,7 @@ JavaScript 液态玻璃控制台，其余 19 种语言做 SDK、中继、宏、�
 
 ## 仓库与交付包的区别
 
-- GitHub 仓库 yousj666/yousj-skydive：全部源码 + 协议一致性用例库
+- GitHub 仓库 Yousj-cc/yousj-skydive：全部源码 + 协议一致性用例库
   conformance/（24 语言 × 920 用例 = 22080 个文件，由
   tools/generate_conformance.py 按 protocol/schema.json 派生）。
 - Windows 交付 zip：精简包，只带核心 exe + 协调服务 + 前端 + SDK + 文档，
