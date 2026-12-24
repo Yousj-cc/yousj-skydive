@@ -78,3 +78,7 @@ Windows 三个 exe 已交叉编译成功并校验为 PE 文件。
 不进日志/审计/仓库；机主接口只允许本机访问；高风险动作必须机主批准；
 动作限流 120/分钟、截图 20/分钟；审计日志脱敏，可在控制台导出 CSV。
 Solidity 审计哈希登记是可选模块（contracts/solidity/），非运行时必需。
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE). No Claude / Anthropic use permitted.
